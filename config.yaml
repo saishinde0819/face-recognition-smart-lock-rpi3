@@ -1,0 +1,22 @@
+camera:
+  index: 0
+  width: 640
+  height: 480
+
+recognition:
+  confidence_threshold: 65.0
+  face_cascade: "/usr/share/opencv4/haarcascades/haarcascade_frontalface_default.xml"
+  model_path: "models/lbph_faces.yml"
+  labels_path: "models/labels.json"
+
+hardware:
+  backend: "mock"       # "mock" or "rpi"
+  enable_lock_output: false
+  relay_bcm_pin: 17     # EXAMPLE ONLY; verify actual wiring
+  relay_active_high: true
+  unlock_pulse_seconds: 3
+
+dashboard:
+  host: "127.0.0.1"
+  port: 5000
+  # Set credentials with DASHBOARD_USERNAME and DASHBOARD_PASSWORD environment variables.

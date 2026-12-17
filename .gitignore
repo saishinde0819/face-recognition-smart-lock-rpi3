@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+*.log
+data/known_faces/*
+!data/known_faces/.gitkeep
+models/*.yml
+models/*.xml
+models/labels.json
+access_logs/
+.DS_Store

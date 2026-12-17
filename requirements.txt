@@ -1,0 +1,6 @@
+Flask>=2.3
+PyYAML>=6.0
+numpy>=1.23
+pytest>=7.0
+# OpenCV is best installed from Raspberry Pi OS apt for Pi compatibility.
+# Ensure your OpenCV build includes cv2.face (opencv-contrib).

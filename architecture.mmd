@@ -1,0 +1,9 @@
+flowchart TD
+    CAM[Camera] --> DET[Face Detection]
+    DET --> REC[LBPH Face Recognition]
+    REC --> AUTH[Authorization Decision]
+    AUTH -->|Authorized| ACT[Relay / Lock Driver]
+    AUTH -->|Unknown| DENY[Access Denied + Event Log]
+    DASH[Flask Dashboard] --> AUTH
+    ACT --> LOCK[Electronic Door Lock]
+    AUTH --> LOG[Local Access Log]
